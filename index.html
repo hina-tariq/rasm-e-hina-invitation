@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#063f31">
+<title>Rasm-e-Hina | Dr. Maira & Dr. Zaigham</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#063f31;--green2:#0b5943;--pink:#ef3d83;--pink2:#ff78a6;--orange:#f28b22;--gold:#d8a94f;--cream:#fff5e8;--ink:#fdf4e9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#042e25;color:var(--ink);font-family:"Cormorant Garamond",serif}
+button,a{font:inherit}.shell{max-width:760px;margin:auto;overflow:hidden;background:radial-gradient(ellipse at 50% 15%,#0c6048 0%,#063f31 45%,#032b23 100%);position:relative;min-height:100vh;box-shadow:0 0 80px #0008}
+.shell:before,.shell:after{content:"";position:absolute;z-index:0;pointer-events:none;width:230px;height:460px;top:0;opacity:.9;background:
+radial-gradient(ellipse at 25% 10%,#ffb5c9 0 5%,transparent 6%),radial-gradient(ellipse at 55% 20%,#f04b87 0 7%,transparent 8%),radial-gradient(ellipse at 35% 36%,#ff9a31 0 7%,transparent 8%),radial-gradient(ellipse at 68% 48%,#e83c7c 0 8%,transparent 9%),radial-gradient(ellipse at 28% 65%,#f7a6b8 0 7%,transparent 8%),radial-gradient(ellipse at 65% 82%,#f18b23 0 9%,transparent 10%),
+repeating-linear-gradient(115deg,transparent 0 19px,#d9ae5c55 20px 22px,transparent 23px 38px)}
+.shell:before{left:-45px}.shell:after{right:-45px;transform:scaleX(-1)}
+section{position:relative;z-index:1;padding:76px 28px;text-align:center}.cover{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:35px 20px}
+.cover-card{width:min(100%,590px);min-height:82svh;border:1px solid #d8ad62;border-radius:48% 48% 10px 10px/22% 22% 10px 10px;padding:76px 24px 46px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;background:linear-gradient(160deg,#064432ee,#032c25f2);box-shadow:inset 0 0 0 7px #d8ad5c22,0 18px 55px #0006}
+.cover-card:before{content:"✿  ❀  ✿";position:absolute;top:20px;color:var(--pink2);font-size:27px;letter-spacing:14px}
+.cover-card:after{content:"❀  ✿  ❀";position:absolute;bottom:18px;color:var(--orange);font-size:27px;letter-spacing:14px}
+.bism{font-size:clamp(17px,3vw,22px);letter-spacing:1px;color:#f9dca2;margin-bottom:22px}.script{font-family:"Great Vibes",cursive;color:#f4c66e;font-weight:400}
+.cover h1{font-size:clamp(58px,12vw,92px);line-height:.9;margin:0 0 8px;text-shadow:0 3px 18px #ffcc7a66}
+.cover .names{font-family:"Playfair Display",serif;font-size:clamp(18px,4vw,27px);letter-spacing:2px;color:#ffe9c8;margin:12px 0}
+.date{font-size:18px;letter-spacing:4px;color:#ffc4d7;margin:16px 0 30px}
+.open-btn,.pill{border:1px solid #e4bb72;background:linear-gradient(135deg,#e98a24,#f4bd5e);color:#15392d;padding:13px 25px;border-radius:40px;letter-spacing:2px;text-transform:uppercase;font-size:12px;font-weight:700;cursor:pointer;box-shadow:0 6px 22px #0004}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;color:#ffc1d5;font-size:13px}
+h2{font-family:"Playfair Display",serif;font-weight:400;font-size:clamp(30px,6vw,46px);line-height:1.15;margin:12px 0;color:#f5c66f}
+h3{font-family:"Playfair Display",serif;font-weight:400;font-size:25px;color:#ffd9a0;margin:8px 0}
+.copy{font-size:clamp(18px,3.4vw,23px);line-height:1.5;max-width:560px;margin:18px auto;color:#fff1e2}
+.gold-rule{width:120px;height:1px;background:linear-gradient(90deg,transparent,#e7bd72,transparent);margin:25px auto}
+.couple{font-family:"Great Vibes",cursive;color:#f4c66e;font-size:clamp(44px,9vw,68px);line-height:1.05;margin:10px 0}
+.smallcaps{letter-spacing:3px;color:#ffc1d5;font-size:13px;text-transform:uppercase}
+.program{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:510px;margin:30px auto}
+.program article{border:1px solid #d5ad6b77;background:#fff8ec0b;padding:20px 12px;border-radius:14px}
+.program strong{display:block;font-family:"Playfair Display",serif;font-size:26px;color:#ffd17b;font-weight:400}
+.program span{font-size:15px;letter-spacing:2px;text-transform:uppercase;color:#ffc2d6}
+.venue{font-family:"Playfair Display",serif;color:#f4c66e;font-size:clamp(25px,5vw,36px);font-style:italic;margin:10px 0}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:22px}
+.pill{text-decoration:none;display:inline-block}
+.pill.alt{background:transparent;color:#ffe7bf}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:20px;text-align:left;max-width:600px;margin:30px auto 0}
+.columns h4{font-family:"Playfair Display",serif;color:#f5c66f;font-style:italic;font-size:20px;margin:0 0 8px;text-decoration:underline}
+.columns p{font-size:19px;line-height:1.28;margin:3px 0}
+.count{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:26px auto}
+.count div{min-width:75px;padding:13px 8px;border:1px solid #e1b96d66;border-radius:12px;background:#ffffff0a}
+.count b{display:block;font-size:30px;color:#ffd17b;font-weight:500}.count span{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#ffc2d6}
+footer{padding:35px 20px 60px;text-align:center;position:relative;z-index:1;color:#f6d9aa}
+footer .script{font-size:47px}
+.music{position:fixed;right:16px;bottom:16px;z-index:5;border:1px solid #edc47a;background:#073d30;color:#ffe6b7;border-radius:50px;padding:11px 16px;box-shadow:0 5px 20px #0007;cursor:pointer;font-size:13px}
+#player{position:fixed;left:0;bottom:0;width:200px;height:200px;opacity:.01;pointer-events:none;z-index:-1}
+.hidden{display:none}
+@media(max-width:520px){section{padding:64px 20px}.cover-card{min-height:84svh;padding:70px 16px 48px}.columns{gap:12px}.columns p{font-size:17px}.program{gap:8px}.shell:before,.shell:after{width:130px;opacity:.65}}
+</style>
+</head>
+<body>
+<div class="shell">
+<section class="cover" id="top">
+  <div class="cover-card">
+    <div class="bism">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+    <div class="eyebrow">A celebration of colour, henna & joy</div>
+    <h1 class="script">Rasm-e-Hina</h1>
+    <div class="names">Dr. Maira Tahir<br><span style="font-style:italic;color:#f6c6d6">&</span><br>Dr. Zaigham Amjad</div>
+    <div class="date">TUESDAY · 15 DECEMBER 2026</div>
+    <button class="open-btn" onclick="document.getElementById('invitation').scrollIntoView({behavior:'smooth'});startMusic()">Tap to open invitation</button>
+    <div style="margin-top:26px;color:#f3c46e;font-size:13px;letter-spacing:2px">IN SHA ALLAH</div>
+  </div>
+</section>
+
+<section id="invitation">
+  <div class="eyebrow">With heartfelt joy</div>
+  <div class="bism">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+  <div class="gold-rule"></div>
+  <p class="copy">Begum & Brig Rehman Tahir SI(M)<br>request the pleasure of your company at the</p>
+  <h2 class="script" style="font-size:clamp(50px,10vw,76px)">Rasm-e-Hina</h2>
+  <p class="copy">of their beloved daughter</p>
+  <div class="couple">Dr. Maira Tahir</div>
+  <div class="smallcaps">with</div>
+  <div class="couple">Dr. Zaigham Amjad</div>
+  <div class="gold-rule"></div>
+  <p class="copy" style="font-style:italic">An evening filled with mehndi, music, laughter and duas.<br>We would be honoured by your presence.</p>
+</section>
+
+<section>
+  <div class="eyebrow">The celebration</div>
+  <h2>Programme</h2>
+  <div class="smallcaps">(In Sha Allah)</div>
+  <div class="program">
+    <article><span>Tuesday</span><strong>15</strong><span>December 2026</span></article>
+    <article><span>Arrival of guests</span><strong>6:30</strong><span>PM</span></article>
+    <article style="grid-column:1/-1"><span>Dinner</span><strong>9:00 PM</strong></article>
+  </div>
+  <div class="gold-rule"></div>
+  <div class="eyebrow">Venue</div>
+  <div class="venue">Blue Lagoon (Ruby Hall)</div>
+  <h3>The Mall, Rawalpindi</h3>
+  <div class="actions">
+    <a class="pill" href="https://www.google.com/maps/search/?api=1&query=Blue+Lagoon+Ruby+Hall+The+Mall+Rawalpindi" target="_blank" rel="noopener">Get directions</a>
+    <a class="pill alt" id="saveDate" href="https://calendar.google.com/calendar/render?action=TEMPLATE" target="_blank" rel="noopener">Save the date</a>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">Counting the moments</div>
+  <h2>The festivities begin in</h2>
+  <div class="count" id="countdown">
+    <div><b id="days">--</b><span>Days</span></div><div><b id="hours">--</b><span>Hours</span></div><div><b id="minutes">--</b><span>Minutes</span></div><div><b id="seconds">--</b><span>Seconds</span></div>
+  </div>
+  <div class="gold-rule"></div>
+  <div class="columns">
+    <div><h4>Looking Forward</h4><p>Maham Tahir</p><p>Mehreen Niazi</p><p>Fatima Jawad</p><p>Beenish Salman</p><p>Anum Salman</p></div>
+    <div><h4>R.S.V.P</h4><p>Ayesha Shahzad</p><p>Maryam Khan</p><p>Sabahat Shafique</p><p>Moeeza Awan</p><p>& All Friends</p></div>
+  </div>
+</section>
+<footer>
+  <div class="script">See you at the Mehndi!</div>
+  <div class="gold-rule"></div>
+  <div class="bism">With love & duas</div>
+  <div style="letter-spacing:3px">BEGUM & BRIG REHMAN TAHIR SI(M)</div>
+  <p style="font-size:13px;color:#e9c995">15 · 12 · 2026</p>
+</footer>
+</div>
+<button class="music" id="musicBtn" onclick="toggleMusic()">♫ Play Mehndi song</button>
+<div id="player"></div>
+<script>
+const eventDate = new Date("2026-12-15T18:30:00+05:00").getTime();
+function tick(){let d=eventDate-Date.now();if(d<=0){document.getElementById("countdown").innerHTML='<h3>The celebration has begun!</h3>';return}
+const vals={days:Math.floor(d/86400000),hours:Math.floor(d%86400000/3600000),minutes:Math.floor(d%3600000/60000),seconds:Math.floor(d%60000/1000)};
+Object.entries(vals).forEach(([k,v])=>document.getElementById(k).textContent=String(v).padStart(2,"0"))}
+tick();setInterval(tick,1000);
+/* SAVE THE DATE: opens Google Calendar with the event filled in. Edit the values below if anything changes. */
+const CAL={title:"Rasm-e-Hina - Dr. Maira Tahir & Dr. Zaigham Amjad",start:"20261215T183000",end:"20261215T230000",tz:"Asia/Karachi",
+location:"Blue Lagoon (Ruby Hall), The Mall, Rawalpindi",
+details:"Begum & Brig Rehman Tahir SI(M) request the pleasure of your company at the Rasm-e-Hina of their beloved daughter Dr. Maira Tahir with Dr. Zaigham Amjad.\n\nTuesday, 15 December 2026\nArrival of guests: 6:30 PM\nDinner: 9:00 PM\nVenue: Blue Lagoon (Ruby Hall), The Mall, Rawalpindi\n\nIn Sha Allah"};
+document.getElementById("saveDate").href="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(CAL.title)+"&dates="+CAL.start+"/"+CAL.end+"&ctz="+encodeURIComponent(CAL.tz)+"&details="+encodeURIComponent(CAL.details)+"&location="+encodeURIComponent(CAL.location);
+/* MUSIC: change VIDEO_ID to use a different YouTube song (the part after v= or youtu.be/) */
+const VIDEO_ID="XZdpT4hh-C4";
+let ytReady=false,player=null,playing=false,wantPlay=false;
+const tag=document.createElement("script");tag.src="https://www.youtube.com/iframe_api";document.head.appendChild(tag);
+function onYouTubeIframeAPIReady(){player=new YT.Player("player",{height:"200",width:"200",videoId:VIDEO_ID,playerVars:{playsinline:1,controls:0,loop:1,playlist:VIDEO_ID},events:{
+onReady:()=>{ytReady=true;player.setVolume(80);if(wantPlay)player.playVideo()},
+onStateChange:e=>{const b=document.getElementById("musicBtn");if(e.data===YT.PlayerState.PLAYING){playing=true;b.textContent="♫ Pause Mehndi song"}else if(e.data===YT.PlayerState.ENDED){player.playVideo()}else if(e.data===YT.PlayerState.PAUSED){playing=false;b.textContent="♫ Play Mehndi song"}},
+onError:()=>{document.getElementById("musicBtn").textContent="♫ Play Mehndi song"}}})}
+/* Called when the guest taps "Tap to open invitation": starts the song right away.
+   If the player is still loading, it starts the moment it is ready. If the phone blocked the first
+   attempt, the guest's next touch anywhere on the page starts it (browsers only allow sound after a touch). */
+function startMusic(){wantPlay=true;if(ytReady&&player){try{player.unMute();player.setVolume(80)}catch(e){}if(!playing)player.playVideo()}}
+["pointerdown","touchend","click","keydown"].forEach(ev=>document.addEventListener(ev,()=>{if(wantPlay&&!playing&&ytReady&&player)player.playVideo()},{passive:true}));
+function toggleMusic(){if(!ytReady||!player){wantPlay=true;document.getElementById("musicBtn").textContent="♫ Loading song…";return}if(playing){wantPlay=false;player.pauseVideo()}else{wantPlay=true;player.playVideo()}}
+</script>
+</body>
+</html>
